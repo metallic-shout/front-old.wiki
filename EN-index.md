@@ -1,4 +1,4 @@
-### Features
+## Features
 
 There are functions to generate shouts and an About page only.
 A shout is decorated text with an added metallic element name.
@@ -14,11 +14,11 @@ Refers to elements classified as metals. Specifically, it includes:
 - Lanthanides
 - Actinides
 
-### Guidelines
+## Guidelines
 
 The emphasis is on simplicity and lightweight performance. Additionally, JavaScript file sizes should be kept to a minimum.
 
-### Do's and Don'ts
+## Do's and Don'ts
 
 Avoid introducing CSS libraries other than tailwindCSS and excessive animation libraries.
 Do not include features unrelated to shout generation.
