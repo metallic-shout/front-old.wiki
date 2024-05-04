@@ -7,3 +7,7 @@
 ### EN
 
 The EN version is on sidebar.
+
+### Others
+
+Not supported.
