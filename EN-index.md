@@ -22,3 +22,8 @@ The emphasis is on simplicity and lightweight performance. Additionally, JavaScr
 
 Avoid introducing CSS libraries other than tailwindCSS and excessive animation libraries.
 Do not include features unrelated to shout generation.
+
+## License
+
+The source code and usage of the technology stack are managed under MIT license.
+The content, wording, and design are managed under CC-BY-4.0 license.
