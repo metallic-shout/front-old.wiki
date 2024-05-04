@@ -1,7 +1,9 @@
-## JP
+## Language
 
-日本語版はこちら。
+### JP
 
-## EN
+サイドバーから選択。
 
-The EN version is here.
+### EN
+
+The EN version is on sidebar.
